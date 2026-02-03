@@ -1,0 +1,38 @@
+{
+  "name": "gx10-n8n-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for n8n to access GX10 Ollama AI capabilities",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc -w",
+    "test": "node --test dist/**/*.test.js",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "n8n",
+    "ollama",
+    "ai",
+    "gx10"
+  ],
+  "author": "holee9",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/holee9/gx10-n8n-mcp.git"
+  }
+}
